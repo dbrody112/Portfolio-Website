@@ -7,6 +7,7 @@ VECTOR_STORE_ID = os.getenv("OPENAI_VECTOR_STORE_ID")
 # Frontend configuration
 ALLOWED_ORIGINS = [
     "http://localhost:5173",
+    "https://YOUR-VERCEL-DOMAIN.vercel.app",
 ]
 
 # Document upload configuration
